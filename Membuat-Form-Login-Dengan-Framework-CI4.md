@@ -40,14 +40,17 @@ Untuk template form login sendiri bebas, disini saya menggunakan stisla, linknya
 
 <?php 
     echo view($tampil);
+
 ![image](https://user-images.githubusercontent.com/62318109/86722734-61910780-c051-11ea-8fc6-b37bd1886cac.png)
 
 Buka file wrapper.php lalu berikan code : 
+
 <?php
 
     echo view('templates/header');
     echo view('templates/content');
     echo view('templates/footer');
+
 ![image](https://user-images.githubusercontent.com/62318109/86722864-8a190180-c051-11ea-917f-fa7d9fd971cf.png)
 
 wrapper.php digunakan untuk memanggil header.php, content.php, dan footer.php yang akan tampil sebagai UI di form login.
