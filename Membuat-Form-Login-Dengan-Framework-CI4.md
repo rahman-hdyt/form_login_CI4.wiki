@@ -73,18 +73,39 @@ Tambahkan juga code tersebut didalam file footer.php, seperti berikut :
 ![image](https://user-images.githubusercontent.com/62318109/86787083-ecdcbe00-c08e-11ea-8308-a9b5dbd7a90d.png)
 
 16. Tambahkan gambar logo dan background untuk memperbagus tampilan. Tammbahkan code berikut untuk menampilkan logo, dengan catatan gambar sudah ada di folder assets.
+
 ![image](https://user-images.githubusercontent.com/62318109/86798101-9e352100-c09a-11ea-8699-e134af0bfe94.png)
+
 Tambahkan juga code berikut pada header:
+
 ![image](https://user-images.githubusercontent.com/62318109/86798627-2f0bfc80-c09b-11ea-9bf8-95423e3a56ac.png)
 
 Sehingga tampilannya seperti berikut : 
+
 ![image](https://user-images.githubusercontent.com/62318109/86798690-4519bd00-c09b-11ea-9bba-5dd78a33be6b.png)
 
 17. Selanjutnya membuat tampilan halaman register.Cari file auth-register.html.
+
 ![image](https://user-images.githubusercontent.com/62318109/86800629-6e3b4d00-c09d-11ea-8a2b-bf9d340e8ac6.png)
 
 18. Copy cukup bagian body saja kedalam file register.php.
+
 ![image](https://user-images.githubusercontent.com/62318109/86801215-fae60b00-c09d-11ea-8e83-412790103ebe.png)
+
+19. Atur link dari login.php agar ter-direct ke register.php. (*Bagian base_url)
+
+![image](https://user-images.githubusercontent.com/62318109/86803227-fcb0ce00-c09f-11ea-829e-84c8b59cbc26.png)
+
+20. Tambahkan method register pada Controllers/user.php.
+
+![image](https://user-images.githubusercontent.com/62318109/86803562-4d282b80-c0a0-11ea-85ee-112ac4c79b33.png)
+
+21. Coba jalankan kembali form login di browser kemudian klik creat now atau buat sekarang. Sehingga tampilna register muncul sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86803809-88c2f580-c0a0-11ea-9465-d2696c1a8ad1.png)
+
+
+
 
 
 
