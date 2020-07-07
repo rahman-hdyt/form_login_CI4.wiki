@@ -38,18 +38,9 @@ Untuk template form login sendiri bebas, disini saya menggunakan stisla, linknya
 
 11. Buka file content.php lalu berikan code :
 
-<?php 
-    echo view($tampil);
-
 ![image](https://user-images.githubusercontent.com/62318109/86722734-61910780-c051-11ea-8fc6-b37bd1886cac.png)
 
 Buka file wrapper.php lalu berikan code : 
-
-<?php
-
-    echo view('templates/header');
-    echo view('templates/content');
-    echo view('templates/footer');
 
 ![image](https://user-images.githubusercontent.com/62318109/86722864-8a190180-c051-11ea-917f-fa7d9fd971cf.png)
 
@@ -68,6 +59,9 @@ function index berfungsi untuk memberikan title/judul web ketika dibuka dibrowse
 Ubah Home menjadi user (*Lihat komentar).
 
 13. Coba jalankan program pada browser, maka tampilannya sementara sebagai berikut : 
+![image](https://user-images.githubusercontent.com/62318109/86778026-1512ef80-c084-11ea-9f4d-b1ab2916b9cf.png)
+
+14. 
 
 
  
