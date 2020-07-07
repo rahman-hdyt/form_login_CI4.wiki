@@ -36,6 +36,39 @@ Untuk template form login sendiri bebas, disini saya menggunakan stisla, linknya
 
 ![image](https://user-images.githubusercontent.com/62318109/86609674-72506780-bfd6-11ea-9396-0826c069c1d3.png)
 
+11. Buka file content.php lalu berikan code :
+
+<?php 
+    echo view($tampil);
+![image](https://user-images.githubusercontent.com/62318109/86722734-61910780-c051-11ea-8fc6-b37bd1886cac.png)
+
+Buka file wrapper.php lalu berikan code : 
+<?php
+
+    echo view('templates/header');
+    echo view('templates/content');
+    echo view('templates/footer');
+![image](https://user-images.githubusercontent.com/62318109/86722864-8a190180-c051-11ea-917f-fa7d9fd971cf.png)
+
+wrapper.php digunakan untuk memanggil header.php, content.php, dan footer.php yang akan tampil sebagai UI di form login.
+
+11. Buat file baru difolder Controllers dengan nama User.php. Berikan code : 
+
+![image](https://user-images.githubusercontent.com/62318109/86723310-fac01e00-c051-11ea-83d6-40b4c918ffac.png)
+
+function index berfungsi untuk memberikan title/judul web ketika dibuka dibrowser dan juga menjalankan variabel tampil di file content.php serta menampilkan (echo) form login dibrowser.
+
+12. Lakukan configurasi pada bagian Routes.php pada folder /config. Configurasinya sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86725123-9605c300-c053-11ea-8aeb-00fa7a22f21a.png)
+
+Ubah Home menjadi user (*Lihat komentar).
+
+13. Coba jalankan program pada browser, maka tampilannya sementara sebagai berikut : 
+
+
+ 
+
 
 
 
