@@ -64,9 +64,25 @@ Tampilan diatas masih belum benar karena program belum men-load file css nya.
 
 14. Buka file header.php, lalu tambahkan code : "<?= base_url('template') ?>" seperti berikut
 ![image](https://user-images.githubusercontent.com/62318109/86787477-5230af00-c08f-11ea-8eb7-a12bf5397d53.png)
+Tambahkan juga code tersebut didalam file footer.php, seperti berikut :
 
+![image](https://user-images.githubusercontent.com/62318109/86796124-780e8180-c098-11ea-8dc4-5ed6db86252a.png)
+
+15. Refresh kembali tampilan form login di browser anda, sehingga tampilannya seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/62318109/86787083-ecdcbe00-c08e-11ea-8308-a9b5dbd7a90d.png)
+
+16. Tambahkan gambar logo dan background untuk memperbagus tampilan. Tammbahkan code berikut untuk menampilkan logo, dengan catatan gambar sudah ada di folder assets.
+![image](https://user-images.githubusercontent.com/62318109/86798101-9e352100-c09a-11ea-8699-e134af0bfe94.png)
+Tambahkan juga code berikut pada header:
+![image](https://user-images.githubusercontent.com/62318109/86798627-2f0bfc80-c09b-11ea-9bf8-95423e3a56ac.png)
+
+Sehingga tampilannya seperti berikut : 
+![image](https://user-images.githubusercontent.com/62318109/86798690-4519bd00-c09b-11ea-9bba-5dd78a33be6b.png)
+
+
+
+
 
 
 
