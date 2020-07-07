@@ -60,8 +60,14 @@ Ubah Home menjadi user (*Lihat komentar).
 
 13. Coba jalankan program pada browser, maka tampilannya sementara sebagai berikut : 
 ![image](https://user-images.githubusercontent.com/62318109/86778026-1512ef80-c084-11ea-9f4d-b1ab2916b9cf.png)
+Tampilan diatas masih belum benar karena program belum men-load file css nya.
 
-14. 
+14. Buka file header.php, lalu tambahkan code : "<?= base_url('template') ?>" seperti berikut
+![image](https://user-images.githubusercontent.com/62318109/86787477-5230af00-c08f-11ea-8eb7-a12bf5397d53.png)
+
+
+![image](https://user-images.githubusercontent.com/62318109/86787083-ecdcbe00-c08e-11ea-8308-a9b5dbd7a90d.png)
+
 
 
  
