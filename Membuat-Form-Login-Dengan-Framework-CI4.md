@@ -80,6 +80,14 @@ Tambahkan juga code berikut pada header:
 Sehingga tampilannya seperti berikut : 
 ![image](https://user-images.githubusercontent.com/62318109/86798690-4519bd00-c09b-11ea-9bba-5dd78a33be6b.png)
 
+17. Selanjutnya membuat tampilan halaman register.Cari file auth-register.html.
+![image](https://user-images.githubusercontent.com/62318109/86800629-6e3b4d00-c09d-11ea-8a2b-bf9d340e8ac6.png)
+
+18. Copy cukup bagian body saja kedalam file register.php.
+![image](https://user-images.githubusercontent.com/62318109/86801215-fae60b00-c09d-11ea-8e83-412790103ebe.png)
+
+
+
 
 
 
