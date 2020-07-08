@@ -104,6 +104,31 @@ Sehingga tampilannya seperti berikut :
 
 ![image](https://user-images.githubusercontent.com/62318109/86803809-88c2f580-c0a0-11ea-9465-d2696c1a8ad1.png)
 
+22. Buka localhost/phpmyadmin atau sqlyog, buat database untuk menampung data registrasi serta proses validasi data ketika login. Buat database dan tabelnya seperti berikut :
+
+![image](https://user-images.githubusercontent.com/62318109/86885226-15ac9400-c11f-11ea-908d-208863cddf96.png)
+
+Disini saya menggunakan email sebagai primary key karena ketika akan melakukan validasi akan melakukan authentifikasi terhadap email.
+
+23. Buka register.php, berikan code : action="<?= base_url('user/regis') ?>" pada tag form
+ 
+![image](https://user-images.githubusercontent.com/62318109/86885648-d7fc3b00-c11f-11ea-8d74-9db394c7b389.png)
+
+Kemudian buat file M_User.php di App/Models. Isi dari file M_User.php adalah code proteksi terhadap tabel user, primary key, dan data lainnya.
+
+![image](https://user-images.githubusercontent.com/62318109/86886140-97e98800-c120-11ea-99d9-a22ae9a8bb8c.png)
+
+Fungsi variabel $allowedfields adalah membatasi data yang ditampilkan didalam databse ketika proses registrasi berjalan.
+
+24. Buat method regis didalam controller user.php, karena didalam register.php method regis sudah dipanggil namun method tersebut belum dibuat sebelumnya. Untuk codenya sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86886433-1f36fb80-c121-11ea-9b66-33ffc9034c85.png)
+![image](https://user-images.githubusercontent.com/62318109/86886480-32e26200-c121-11ea-9eae-f0609418ef3f.png)
+![image](https://user-images.githubusercontent.com/62318109/86886551-56a5a800-c121-11ea-9dad-c123241eecba.png)
+
+
+
+
 
 
 
