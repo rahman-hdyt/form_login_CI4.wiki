@@ -109,6 +109,11 @@ Sehingga tampilannya seperti berikut :
 ![image](https://user-images.githubusercontent.com/62318109/86885226-15ac9400-c11f-11ea-908d-208863cddf96.png)
 
 Disini saya menggunakan email sebagai primary key karena ketika akan melakukan validasi akan melakukan authentifikasi terhadap email.
+Lakukan configurasi pada App/Config/database.php sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86889784-82775c80-c126-11ea-8a81-09ba63bc88a8.png)
+
+Ini dilakukan agar aplikasi form_login terkoneksi dengan database yang telah dibuat.
 
 23. Buka register.php, berikan code : action="<?= base_url('user/regis') ?>" pada tag form
  
@@ -125,6 +130,27 @@ Fungsi variabel $allowedfields adalah membatasi data yang ditampilkan didalam da
 ![image](https://user-images.githubusercontent.com/62318109/86886433-1f36fb80-c121-11ea-9b66-33ffc9034c85.png)
 ![image](https://user-images.githubusercontent.com/62318109/86886480-32e26200-c121-11ea-9eae-f0609418ef3f.png)
 ![image](https://user-images.githubusercontent.com/62318109/86886551-56a5a800-c121-11ea-9dad-c123241eecba.png)
+
+Didalam method regis terdapat variabel $userModel untuk men-load model M_User.php, variabel $now untuk configurasi tahun, tanggal, dan hari registrasi, variabel $valid untuk melakukan validasi ketika melakukan registrasi, misalnya ketika tidak/lupa menginputkan nama atau email atau password maka registrasi tidak akan berjalan, sebagai contoh seperti berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86888708-d3865100-c124-11ea-93f8-cb9e26edb273.png)
+
+Saya akan melakukan registrasi tanpa menginputkan apapun, maka sistem akan melakukan validasi dan akan muncul tampilan seperti dibawah : 
+
+![image](https://user-images.githubusercontent.com/62318109/86888804-003a6880-c125-11ea-8109-94bc07bfa9ed.png)
+
+Itu adalah fungsi dari perintah "rules => required". Selain itu diberikan juga rules is_unique pada email, maksudnya adalah email yang akan diinputkan ketika registrasi tidak boleh sama, atau tidak boleh digunakan  lebih dari satu kali. Kemudian diberikan fungsi if(!$valid) artinya ketika melakukan registrasi data yang diinputkan tidak valid, maka akan muncul error, kemudian else atau jika valid maka data akan masuk ke variabel $data, dan akan dimunculkan session berisi pop up "Selamat Registrasi Berhasil".
+
+![image](https://user-images.githubusercontent.com/62318109/86889625-42b07500-c126-11ea-83d8-c4a8a86a2e0c.png)
+
+Semua data user yang telah diinputkan telah direkam didalam database.
+
+![image](https://user-images.githubusercontent.com/62318109/86889968-d1bd8d00-c126-11ea-9215-8ce137019203.png)
+
+25.
+
+
+
 
 
 
