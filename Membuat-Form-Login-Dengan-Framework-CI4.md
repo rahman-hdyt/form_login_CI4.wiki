@@ -1,7 +1,7 @@
 ### Langkah-langkahnya sebagai berikut :
 1. Download framework CI4 beserta template boostrap form login. linknya : https://github.com/codeigniter4/framework/archive/v4.0.3.zip. 
 Untuk template form login sendiri bebas, disini saya menggunakan stisla, linknya : https://github.com/stisla/stisla/archive/master.zip
-2. Extract file .zip framework-4.0.3.zip kemudian paste ke xampp/htdocs/. Ubah nama framework sesuai keinginan, disini saya memberikan nama login_form.
+2. Extract file .zip framework-4.0.3.zip kemudian paste ke xampp/htdocs/. Ubah nama framework sesuai keinginan, disini saya memberikan nama form_login.
 
 ![image](https://user-images.githubusercontent.com/62318109/86606560-59de4e00-bfd2-11ea-9b96-8f272be8e2fc.png)
 
@@ -12,7 +12,7 @@ Untuk template form login sendiri bebas, disini saya menggunakan stisla, linknya
 
 ![image](https://user-images.githubusercontent.com/62318109/86607301-4bdcfd00-bfd3-11ea-9a2b-f0ef765ceab5.png)
 
-5. Copy folder .github, assets, dev, pages, dan source saja kedalam xampp/htdocs/login_form/public/.
+5. Copy folder .github, assets, dev, pages, dan source saja kedalam xampp/htdocs/form_login/public/.
 
 ![image](https://user-images.githubusercontent.com/62318109/86607877-0240e200-bfd4-11ea-9464-506754575fb2.png)
 
@@ -147,7 +147,36 @@ Semua data user yang telah diinputkan telah direkam didalam database.
 
 ![image](https://user-images.githubusercontent.com/62318109/86889968-d1bd8d00-c126-11ea-9215-8ce137019203.png)
 
-25.
+26. Buat file baru bernama koneksi.php di dalam folder form_login. codenya sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86991951-8b216e80-c1ca-11ea-96f6-c60d0eb4d106.png)
+
+Code tersebut untuk mengkoneksi form login dengan database form_login_db.
+
+26. Masukkan code berikut ke dalam login.php sebagai code validasi yang akan memunculkan alert jika email atau password yang dimasukkan salah : 
+
+![image](https://user-images.githubusercontent.com/62318109/86991854-4a295a00-c1ca-11ea-928c-896f42f21d45.png)
+
+Untuk keterangan fungsi setiap code ada di komentar.
+
+27. Buat halaman dashboard/home (terserah) sebagai halaman direct dari form login. Disini saya menggunakan dashboard dari stisla. Kemudian berikan code agar ketika berhasil login program mendirect ke halaman dashboar : 
+
+![image](https://user-images.githubusercontent.com/62318109/86992854-ae4d1d80-c1cc-11ea-9ee1-2eba205781fc.png)
+
+Nama halaman dashboard saya index-0.html dan saya mengaksesnya dari folder template/pages/index-0.html.
+
+28. Jalankan program, kemudian coba masukkan email atau password yang salah, dan hasilnya seperti berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86993094-4f3bd880-c1cd-11ea-9e96-f72f6f71bfe5.png)
+
+Kemudian masuk dengan email atau password yang benar maka hasilnya sebagai berikut : 
+
+![image](https://user-images.githubusercontent.com/62318109/86993122-62e73f00-c1cd-11ea-9d77-ebc00ec46d2c.png)
+
+29. Sekian wiki tentang membuata form login dengan Codeigneither 4, Semoga bermanfaat Assalamualaikum Warahmatullahi Wabarokatuh.....
+
+
+
 
 
 
